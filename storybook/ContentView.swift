@@ -16,7 +16,6 @@ struct ContentView: View {
     @State var viewModel = ViewModel()
     @State var isExploring = false
     
-    // Photo picker states for each image slot
     @State var selectedImage1: UIImage?
     @State var selectedImage2: UIImage?
     @State var selectedImage3: UIImage?
@@ -151,7 +150,6 @@ struct ContentView: View {
                                 .foregroundStyle(.white)
                                 .frame(width: 100, height: 100)
                                 .background(Image("tapes.002"))
-                            //                                .background(LinearGradient(colors: [.yellow, .orange], startPoint: .top, endPoint: .bottom))
                                 .clipShape(Circle())
                                 .shadow(color: .black.opacity(0.2), radius: 8)
                                 .offset(y: 180)
@@ -208,7 +206,6 @@ struct ContentView: View {
                                 .foregroundStyle(.white)
                                 .frame(width: 100, height: 100)
                                 .background(Image("tapes.004"))
-                            //                                .background(LinearGradient(colors: [.green, .mint], startPoint: .top, endPoint: .bottom))
                                 .clipShape(Circle())
                                 .shadow(color: .black.opacity(0.2), radius: 8)
                                 .offset(y: 180)
@@ -266,7 +263,6 @@ struct ContentView: View {
                                 .foregroundStyle(.white)
                                 .frame(width: 100, height: 100)
                                 .background(Image("tapes.006"))
-                            //                                .background(LinearGradient(colors: [.pink, .purple], startPoint: .top, endPoint: .bottom))
                                 .clipShape(Circle())
                                 .shadow(color: .black.opacity(0.2), radius: 8)
                                 .offset(y: 180)
@@ -344,13 +340,7 @@ struct ContentView: View {
                         .foregroundStyle(.black)
                         .padding(.horizontal, 24)
                         .background(.white)
-//                        .background(
-//                            Image("tapes.003").resizable().scaledToFill().frame(width: 550)
-//                                .shadow(color: .black.opacity(0.2), radius: 8)
-//                        )
                         .offset(y: -300)
-                    //                        .clipped()
-                    
                 }
                 
                 Spacer()
@@ -501,5 +491,4 @@ struct StoryView: View {
 
 #Preview {
     ContentView()
-    //        StoryView(story: Story(title: "Sampldfsdfsdfsdfsdfsdfsdfe", content: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus euismod est vitae quam varius convallis. Vivamus hendrerit arcu et metus fringilla consectetur. In fringilla dui mollis ante iaculis rhoncus. Suspendisse quis nisl felis. Mauris vel accumsan arcu. Aliquam ac porttitor sem. In hac habitasse platea dictumst. Phasellus mi turpis, pellentesque at tincidunt facilisis, pulvinar eget mauris. Aliquam sagittis quis ex eget pellentesque. Orci varius natoque penatibus et magnis dis parturient montes"), selectedImage1: UIImage(named: "dog")!, selectedImage2: UIImage(named: "dog")!, selectedImage3: UIImage(named: "dog")!)
 }
